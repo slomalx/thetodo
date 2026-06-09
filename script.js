@@ -21,3 +21,5 @@ function addTask() {
 }
 
 addButton.addEventListener('click', addTask)
+
+console.log('test');
